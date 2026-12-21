@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Family 100 Brilian Way 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,800;1,800&display=swap" rel="stylesheet">
+<style>
+/* Biru Nusantara (utama), Biru Cakrawala (pendukung), Biru Mentari (aksen) */
+:root{color-scheme:light;--nus:#00529C;--cak:#0F7DC2;--men:#1EA5E6;--sky:#E6F3FC;--bg:#F3F8FD;--ink:#0B2545;--mut:#4A6280;--line:#C9DFF2}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--men);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+h1,h2,h3{margin:0;line-height:1.1}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+header{background:var(--nus);color:#fff}
+header .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-block:12px}
+.brand{display:flex;flex-direction:column;margin-right:auto}
+.brand b{font-size:22px;font-weight:800;font-style:italic}
+.brand span{font-size:13px;opacity:.85}
+nav{display:flex;background:rgba(255,255,255,.12);border-radius:999px;padding:4px}
+nav a{color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;font-weight:600;font-size:15px;min-height:40px;display:flex;align-items:center}
+nav a.on{background:#fff;color:var(--nus)}
+.live{font-size:13px;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.15)}
+
+#dash{padding-block:20px 40px}
+.top{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:20px}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}}
+.qtabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
+.qtabs button{min-width:44px;height:44px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--nus);font-weight:800}
+.qtabs button.on{background:var(--nus);border-color:var(--nus);color:#fff}
+.qtabs .lbl{font-weight:600;color:var(--mut);margin-right:4px}
+.qtabs .sp{margin-left:auto}
+.board{background:linear-gradient(160deg,var(--nus),#003B73);border-radius:24px;padding:22px;color:#fff;box-shadow:0 14px 40px rgba(0,82,156,.25)}
+.bq{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.35);border-radius:18px;padding:16px 18px;margin-bottom:18px}
+.bq i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--men);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:24px}
+.bq h2{font-size:clamp(20px,2.6vw,30px);font-weight:800;font-style:italic}
+.bq small{display:block;font-size:13px;opacity:.8;margin-bottom:4px}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) auto 84px;align-items:center;gap:12px;border:2px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;border-radius:14px;padding:10px 12px;min-height:62px;text-align:left}
+.row:disabled{cursor:default}
+.row .n{width:40px;height:40px;border-radius:50%;background:#fff;color:var(--nus);display:grid;place-items:center;font-weight:800}
+.row .t{font-weight:800;font-size:clamp(16px,2vw,21px)}
+.row .p{background:var(--men);border-radius:10px;text-align:center;font-weight:800;font-size:22px;padding:6px 0}
+.row .hit{font-size:12px;background:rgba(255,255,255,.18);padding:4px 8px;border-radius:999px;white-space:nowrap}
+.row.on{background:#fff;color:var(--nus);border-color:#fff;animation:pop .45s}
+.row.on .n,.row.on .p{background:var(--nus);color:#fff}
+@keyframes pop{0%{transform:rotateX(90deg)}100%{transform:none}}
+.bstat{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:14px;font-size:14px;opacity:.9}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px}
+.card h3{font-size:18px;margin-bottom:12px;color:var(--nus)}
+.lb{display:grid;gap:8px}
+.lb .it{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center}
+.lb .rk{font-weight:800;color:var(--cak);text-align:center}
+.lb .nm{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb .bar{height:8px;border-radius:8px;background:var(--sky);margin-top:4px;overflow:hidden}
+.lb .bar i{display:block;height:100%;background:var(--cak);border-radius:8px}
+.lb .sc{font-weight:800;font-size:20px;color:var(--nus)}
+.lb .it.first .sc{font-size:26px}
+.empty{color:var(--mut);font-size:14px}
+.qr{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:center}
+.qr #qr{width:120px;height:120px;background:#fff}
+.qr #qr img,.qr #qr canvas{width:120px!important;height:120px!important}
+.qr a{color:var(--cak);font-weight:600;overflow-wrap:anywhere;font-size:14px}
+
+#host{margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+@media(max-width:860px){#host{grid-template-columns:minmax(0,1fr)}}
+.ctl{display:flex;flex-wrap:wrap;gap:8px}
+.btn{min-height:44px;padding:0 16px;border-radius:12px;border:2px solid var(--nus);background:var(--nus);color:#fff;font-weight:600}
+.btn.alt{background:#fff;color:var(--nus)}
+.btn.ghost{border-color:var(--line);background:#fff;color:var(--mut)}
+.field{display:grid;gap:4px;margin-bottom:10px}
+.field label{font-size:13px;font-weight:600;color:var(--mut)}
+input[type=text],input[type=password],select,textarea{width:100%;min-height:44px;font-size:16px;border:2px solid var(--line);border-radius:12px;padding:8px 12px;background:#fff;color:var(--ink)}
+textarea{min-height:150px;font-size:14px;line-height:1.5}
+.opt{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px;font-size:15px}
+.opt select{width:auto}
+.feed{display:grid;gap:8px;max-height:460px;overflow:auto}
+.fi{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px}
+.fi b{display:block;font-size:16px}
+.fi small{color:var(--mut);font-size:13px}
+.chip{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.chip.y{background:var(--nus);color:#fff}.chip.m{background:var(--sky);color:var(--nus)}.chip.n{background:#EEF1F5;color:var(--mut)}.chip.o{background:#fff;color:var(--cak);border:1px solid var(--cak)}
+details{margin-top:14px}
+summary{cursor:pointer;font-weight:600;color:var(--nus);min-height:44px;display:flex;align-items:center}
+.note{font-size:13px;color:var(--mut)}
+.mcrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) auto;gap:8px}
+.pinrow{display:flex;gap:8px;flex-wrap:wrap}
+.pinrow input{max-width:200px}
+@media(max-width:560px){.mcrow{grid-template-columns:minmax(0,1fr)}.fi{grid-template-columns:minmax(0,1fr)}}
+
+#play{max-width:560px;margin:0 auto;padding:20px 16px 48px}
+.pq{background:var(--nus);color:#fff;border-radius:20px;padding:18px;margin-bottom:16px}
+.pq small{opacity:.85;font-size:13px}
+.pq h2{font-size:22px;font-weight:800;font-style:italic;margin-top:4px}
+.big{width:100%;min-height:52px;font-size:17px}
+.score{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.score div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;text-align:center}
+.score b{display:block;font-size:30px;color:var(--nus);line-height:1.1}
+.score span{font-size:13px;color:var(--mut)}
+.mine{display:grid;gap:8px;margin-top:14px}
+.mine div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.mine em{font-style:normal;font-weight:800;color:var(--nus);white-space:nowrap}
+.wait{text-align:center;padding:12px;border-radius:12px;background:var(--sky);color:var(--nus);font-weight:600;margin-top:10px}
+.who{font-size:14px;color:var(--mut);margin-bottom:12px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.who button{background:none;border:0;color:var(--cak);font-weight:600;padding:0;min-height:32px}
+.banner{background:var(--sky);color:var(--nus);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14px;margin:14px 0 0}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-size:15px;max-width:calc(100% - 32px);opacity:0;pointer-events:none;transition:opacity .25s}
+#toast.on{opacity:1}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><b>FAMILY 100</b><span>Brilian Way Edition 2026 · BRI</span></div>
+  <nav><a href="#dashboard" id="navDash">Dashboard</a><a href="#peserta" id="navPlay">Peserta</a></nav>
+  <span class="live" id="live">Menghubungkan…</span>
+</div></header>
+
+<div class="wrap"><p class="banner hide" id="demo">Mode coba: database belum diisi di <b>config.js</b>, jadi data hanya tersimpan di browser ini. Buka tab Dashboard dan Peserta di browser yang sama untuk mencoba.</p></div>
+
+<main id="dash" class="wrap">
+  <div class="top">
+    <section>
+      <div class="qtabs" id="qtabs"></div>
+      <div class="board">
+        <div class="bq"><i>?</i><div><small id="bqn"></small><h2 id="bq"></h2></div></div>
+        <div class="rows" id="rows"></div>
+        <div class="bstat"><span id="bopen"></span><span id="bcount"></span></div>
+      </div>
+    </section>
+    <aside style="display:grid;gap:20px;align-content:start">
+      <div class="card"><h3>Klasemen tim</h3><div class="lb" id="lbTeam"></div></div>
+      <div class="card"><h3>Peserta terbaik</h3><div class="lb" id="lbInd"></div></div>
+      <div class="card"><h3>Scan untuk ikut bermain</h3><div class="qr"><div id="qr"></div><a id="plink" href="#peserta"></a></div></div>
+    </aside>
+  </div>
+
+  <div class="card" id="pinCard" style="margin-top:22px">
+    <h3>Masuk sebagai host</h3>
+    <form id="pinF" class="pinrow"><input type="password" id="pin" inputmode="numeric" placeholder="PIN host" aria-label="PIN host" autocomplete="off"><button class="btn">Buka kontrol</button></form>
+  </div>
+
+  <section id="host" class="hide">
+    <div class="card">
+      <h3>Kontrol host</h3>
+      <div class="ctl">
+        <button class="btn" id="bOpen">Tutup jawaban</button>
+        <button class="btn alt" id="bAll">Buka semua jawaban</button>
+        <button class="btn alt" id="bNone">Tutup papan</button>
+        <button class="btn alt" id="bNext">Soal berikutnya →</button>
+        <button class="btn ghost" id="bFull">Layar penuh</button>
+      </div>
+      <div class="opt">
+        <label for="maxAns">Jatah jawaban per peserta per soal</label>
+        <select id="maxAns"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+      </div>
+      <div class="opt"><label><input type="checkbox" id="showRes"> Peserta langsung melihat hasil jawabannya</label></div>
+      <p class="note">Klik baris di papan untuk membuka/menutup satu jawaban. Baris yang sudah ditebak peserta menampilkan jumlah tim yang menemukannya.</p>
+
+      <h3 style="margin-top:18px">Input manual (MC)</h3>
+      <p class="note" style="margin-top:-6px">Untuk tim yang menjawab lisan di panggung.</p>
+      <div class="mcrow">
+        <input type="text" id="mcteam" placeholder="Nama tim" list="teamlist" aria-label="Nama tim">
+        <input type="text" id="mcans" placeholder="Jawaban" aria-label="Jawaban">
+        <button class="btn" id="mcgo">Masukkan</button>
+      </div>
+      <datalist id="teamlist"></datalist>
+
+      <details id="keyEd">
+        <summary>Kunci jawaban &amp; kata kunci</summary>
+        <p class="note">Satu baris per jawaban, urut dari poin 100 ke 20. Format: <b>Jawaban | kata kunci, sinonim, …</b></p>
+        <div id="keyBox"></div>
+        <div class="ctl" style="margin-top:10px"><button class="btn" id="keySave">Simpan kunci</button><button class="btn ghost" id="keyDef">Kembalikan bawaan</button></div>
+      </details>
+      <details>
+        <summary>Reset permainan</summary>
+        <p class="note">Menghapus semua peserta, jawaban, dan poin. Kunci jawaban tetap.</p>
+        <button class="btn alt" id="bReset">Ya, hapus semua dan mulai dari awal</button>
+      </details>
+      <p class="note" style="margin-top:14px"><button class="btn ghost" id="bLogout">Keluar dari mode host</button></p>
+    </div>
+    <div class="card">
+      <h3 id="feedH">Jawaban masuk</h3>
+      <p class="note" style="margin-top:-6px">Kolom kanan untuk mengoreksi hasil otomatis bila perlu.</p>
+      <div class="feed" id="feed"></div>
+    </div>
+  </section>
+</main>
+
+<main id="play" class="hide">
+  <div id="join" class="card">
+    <h3>Gabung permainan</h3>
+    <form id="joinF">
+      <div class="field"><label for="pname">Nama</label><input type="text" id="pname" required maxlength="40" autocomplete="name"></div>
+      <div class="field"><label for="pteam">Tim / Unit kerja</label><input type="text" id="pteam" required maxlength="40" list="teamlist"></div>
+      <button class="btn big">Masuk</button>
+    </form>
+  </div>
+  <div id="game" class="hide">
+    <div class="who"><span id="whoTxt"></span><button id="chg">Ganti nama/tim</button></div>
+    <div class="score"><div><b id="myPts">0</b><span>Poin saya</span></div><div><b id="tmPts">0</b><span id="tmLbl">Poin tim</span></div></div>
+    <div class="pq"><small id="pqn"></small><h2 id="pqt"></h2></div>
+    <form id="ansF" class="card">
+      <div class="field"><label for="pans">Jawaban kamu</label><input type="text" id="pans" maxlength="80" autocomplete="off"></div>
+      <button class="btn big" id="ansBtn">Kirim jawaban</button>
+      <div class="wait hide" id="waitMsg"></div>
+      <div class="mine" id="mine"></div>
+    </form>
+  </div>
+</main>
+<div id="toast" role="status"></div>
+
+<script src="config.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+{
+const PTS=[100,80,60,40,20];
+const DEF=[
+ {q:"Mengapa menjaga kerahasiaan data nasabah merupakan bagian dari Customer Focus?",a:[
+  ["Menjaga kepercayaan nasabah","percaya, kepercayaan, dipercaya, trust, amanah, yakin, loyal, loyalitas"],
+  ["Melindungi nasabah dari penipuan & kejahatan","melindungi, perlindungan, keamanan, aman, penipuan, ditipu, menipu, tipu, fraud, kejahatan, kebocoran data, bocor, skimming, phishing, disalahgunakan, penyalahgunaan"],
+  ["Mematuhi aturan & regulasi (UU PDP, rahasia bank)","aturan, regulasi, undang undang, uu pdp, hukum, kepatuhan, patuh, compliance, rahasia bank, ojk, ketentuan, sop"],
+  ["Menghormati privasi & hak nasabah","privasi, privacy, hak nasabah, menghormati, menghargai, kerahasiaan pribadi"],
+  ["Menjaga reputasi & citra BRI","reputasi, citra, nama baik, image, kredibilitas"]]},
+ {q:"Apa yang sebaiknya dilakukan ketika mengalami kegagalan dalam pekerjaan?",a:[
+  ["Evaluasi diri & belajar dari kesalahan","evaluasi, introspeksi, intropeksi, refleksi, belajar, pelajaran, koreksi diri, muhasabah"],
+  ["Bangkit & pantang menyerah","bangkit, pantang menyerah, tidak menyerah, coba lagi, mencoba lagi, semangat, move on, terus berusaha, tidak putus asa"],
+  ["Mencari solusi & memperbaiki","solusi, perbaiki, perbaikan, memperbaiki, improve, improvisasi, strategi baru, cari jalan keluar"],
+  ["Minta masukan atasan / rekan kerja","masukan, saran, feedback, diskusi, konsultasi, mentor, atasan, coaching, sharing, bimbingan"],
+  ["Menerima & bertanggung jawab","menerima, ikhlas, tanggung jawab, mengakui, akui kesalahan, sabar, berpikir positif, positif, berdoa, legowo"]]},
+ {q:"Apa dampak positif jika setiap anggota tim memiliki rasa tanggung jawab yang tinggi?",a:[
+  ["Target & tujuan tercapai","target, tercapai, tujuan, kinerja, performa, produktif, produktivitas, hasil maksimal, sukses, berhasil"],
+  ["Pekerjaan selesai tepat waktu","tepat waktu, deadline, selesai, cepat, on time, efisien waktu"],
+  ["Tim kompak & kerja sama solid","kompak, solid, kerja sama, kerjasama, teamwork, harmonis, sinergi, kekompakan, kebersamaan"],
+  ["Saling percaya antar anggota","percaya, kepercayaan, saling percaya, trust, dipercaya, andal"],
+  ["Minim kesalahan, kualitas meningkat","kesalahan, minim kesalahan, error, kualitas, berkualitas, rapi, efektif, efisien, akurat"]]},
+ {q:"Ketika terjadi perbedaan pendapat dalam tim, apa yang sebaiknya dilakukan?",a:[
+  ["Musyawarah / diskusi bersama","musyawarah, diskusi, mufakat, rapat, berunding, dialog, bicarakan"],
+  ["Saling menghargai pendapat","menghargai, menghormati, toleransi, respek, respect, saling menghargai"],
+  ["Mendengarkan semua pihak","mendengarkan, dengar, terbuka, open minded, berpikiran terbuka, memahami"],
+  ["Mencari jalan tengah / solusi terbaik","solusi, jalan tengah, kompromi, win win, kesepakatan, sepakat, titik temu"],
+  ["Tetap tenang & minta arahan pimpinan","tenang, kepala dingin, tidak emosi, sabar, pimpinan, atasan, mediasi, mediator, voting"]]},
+ {q:"Ketika menghadapi tekanan untuk melakukan sesuatu yang bertentangan dengan aturan, apa yang harus dilakukan Insan BRILiaN?",a:[
+  ["Menolak dengan tegas","tolak, menolak, tegas, tidak mau, berani berkata tidak, say no, menghindar"],
+  ["Melaporkan ke atasan / Whistleblowing","lapor, laporkan, melapor, whistleblowing, whistle blowing, wbs, atasan, kepatuhan, compliance, pengaduan"],
+  ["Tetap patuh pada aturan & SOP","patuh, taat, sop, aturan, kode etik, prosedur, ketentuan, regulasi, sesuai aturan"],
+  ["Menjunjung integritas & kejujuran","integritas, jujur, kejujuran, amanah, akhlak, etika, moral"],
+  ["Memahami risiko & konsekuensinya","risiko, resiko, sanksi, konsekuensi, hukuman, dampak, akibat"]]}
+];
+const DEFS={q:0,open:true,show:true,max:3,rev:{},ov:{},key:null};
+let S=JSON.parse(JSON.stringify(DEFS)),P={};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const keyOf=()=>Array.isArray(S.key)&&S.key.length===5?S.key:DEF;
+const toast=(m)=>{const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("on"),2800)};
+
+/* ---------- pencocokan jawaban ---------- */
+const STOP=new Set("yang dan atau untuk dengan agar supaya harus dari ke di itu ini kita kami saya aku akan lebih jadi menjadi bisa dapat ada para kepada oleh pada sebagai karena biar sih aja saja juga dong lah yg utk dgn krn dg dlm dalam the a".split(" "));
+const ALIAS={tdk:"tidak",gk:"tidak",ga:"tidak",gak:"tidak",nggak:"tidak",enggak:"tidak",engga:"tidak",jangan:"tidak",jgn:"tidak",kerjasama:"kerja sama",sm:"sama",bgt:"banget"};
+const norm=s=>String(s||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+const toks=s=>norm(s).split(" ").map(w=>ALIAS[w]||w).join(" ").split(" ").filter(w=>w&&!STOP.has(w));
+function stem(w){
+  let x=w;
+  for(const s of["nya","lah","kah","kan","an","i"])if(x.endsWith(s)&&x.length-s.length>=4){x=x.slice(0,-s.length);break}
+  for(const p of["memper","meng","meny","mem","men","me","peng","peny","pem","pen","per","pe","ber","be","ter","di","ke","se"])if(x.startsWith(p)&&x.length-p.length>=4){x=x.slice(p.length);break}
+  return x;
+}
+function lev(a,b){const m=a.length,n=b.length;let d=Array.from({length:n+1},(_,j)=>j);for(let i=1;i<=m;i++){let p=d[0];d[0]=i;for(let j=1;j<=n;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,p+(a[i-1]===b[j-1]?0:1));p=t}}return d[n]}
+function tm(a,b){
+  let best=0;
+  for(const x of[a,stem(a)])for(const y of[b,stem(b)]){
+    if(x===y)return 1;
+    const [s,l]=x.length<y.length?[x,y]:[y,x];
+    if(s.length>=4&&l.includes(s))best=Math.max(best,.9);
+    if(s.length>=4){const sim=1-lev(x,y)/l.length;if(sim>=.78)best=Math.max(best,sim)}
+  }
+  return best;
+}
+function phrase(inT,inJ,kw){
+  const kt=toks(kw);if(!kt.length)return 0;
+  const kj=kt.join("");if(kj.length>=5&&inJ.includes(kj))return 1;
+  let sum=0;for(const t of kt){let b=0;for(const u of inT)b=Math.max(b,tm(u,t));sum+=b}
+  return sum/kt.length;
+}
+function match(text,qk){
+  const inT=toks(text),inJ=inT.join("");let best={slot:-1,score:0};
+  if(!inT.length)return best;
+  qk.a.forEach(([label,kws],i)=>{for(const kw of[label,...String(kws||"").split(",")]){const s=phrase(inT,inJ,kw);if(s>best.score)best={slot:i,score:s}}});
+  if(best.score<.65)best.slot=-1;
+  return best;
+}
+const ovKey=(id,q,i)=>(id+"_"+q+"_"+i).replace(/[^A-Za-z0-9_-]/g,"-");
+
+
+
+/* ---------- penyimpanan: Firebase atau mode coba ---------- */
+const CFG=window.F100||{},ROOM=String(CFG.ROOM||"brilian2026").replace(/[.#$\[\]\/]/g,"-");
+const arr=x=>Array.isArray(x)?x.filter(a=>a!=null):x&&typeof x==="object"?Object.values(x):[];
+function fixState(v){
+  const s={...JSON.parse(JSON.stringify(DEFS)),...(v||{})};
+  const rev={};for(const [k,x] of Object.entries(s.rev||{}))rev[k]=arr(x);s.rev=rev;
+  s.ov=s.ov||{};
+  if(s.key){s.key=arr(s.key).map(k=>({q:k.q,a:arr(k.a).map(x=>arr(x))}))}
+  return s;
+}
+function fixPlayer(p){const ans={};for(const [k,x] of Object.entries((p&&p.ans)||{}))if(x)ans[k]=arr(x);return{...p,ans}}
+let store;
+if(CFG.DB_URL&&window.firebase){
+  try{
+    firebase.initializeApp({databaseURL:CFG.DB_URL});
+    const base=firebase.database().ref("f100/"+ROOM);
+    store={
+      setState:s=>base.child("state").set(s),
+      setPlayer:(id,d)=>base.child("players/"+id).set(d),
+      delAll:()=>base.child("players").remove(),
+      onState:cb=>base.child("state").on("value",s=>cb(s.val()),err),
+      onPlayers:cb=>base.child("players").on("value",s=>cb(s.val()||{}),err),
+    };
+    firebase.database().ref(".info/connected").on("value",s=>{$("live").textContent=s.val()?"● Live":"Menghubungkan ulang…"});
+  }catch(e){store=null}
+}
+function err(){$("live").textContent="Koneksi bermasalah";toast("Database menolak akses. Cek aturan (Rules) Firebase.")}
+if(!store){
+  $("demo").classList.remove("hide");$("live").textContent="Mode coba";
+  const K1="f100_"+ROOM+"_state",K2="f100_"+ROOM+"_players",subs={s:[],p:[]};
+  const rd=k=>{try{return JSON.parse(localStorage.getItem(k)||"null")}catch{return null}};
+  const wr=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+  addEventListener("storage",e=>{if(e.key===K1)subs.s.forEach(f=>f(rd(K1)));if(e.key===K2)subs.p.forEach(f=>f(rd(K2)||{}))});
+  store={
+    setState:async s=>wr(K1,s),
+    setPlayer:async(id,d)=>{const p=rd(K2)||{};p[id]=d;wr(K2,p)},
+    delAll:async()=>wr(K2,{}),
+    onState:cb=>{subs.s.push(cb);cb(rd(K1))},
+    onPlayers:cb=>{subs.p.push(cb);cb(rd(K2)||{})},
+  };
+}
+
+/* ---------- identitas ---------- */
+let me;try{me=localStorage.getItem("f100pid")}catch{}
+if(!me){me="p"+Math.random().toString(36).slice(2,10)+Date.now().toString(36);try{localStorage.setItem("f100pid",me)}catch{}}
+let host=false;try{host=sessionStorage.getItem("f100host")==="1"}catch{}
+let editingName=false;
+
+/* ---------- skor ---------- */
+let R={};
+function compute(){
+  const K=keyOf(),res={},teams={},inds=[],hits=[0,1,2,3,4].map(()=>[0,1,2,3,4].map(()=>new Set()));
+  for(const [id,p] of Object.entries(P)){
+    const tkey=norm(p.team)||"-";
+    teams[tkey]=teams[tkey]||{name:p.team||"-",found:[0,1,2,3,4].map(()=>new Set())};
+    let tot=0;res[id]={};
+    for(let q=0;q<5;q++){
+      const list=(p.ans&&p.ans[q])||[],found=new Set();
+      res[id][q]=list.map((a,i)=>{
+        const m=match(a.t,K[q]),o=S.ov&&S.ov[ovKey(id,q,i)];
+        const slot=o!==undefined&&o!==null?o:m.slot;
+        if(slot>=0){found.add(slot);teams[tkey].found[q].add(slot);hits[q][slot].add(tkey)}
+        return {...a,i,slot,score:m.score,ovr:o!==undefined&&o!==null};
+      });
+      for(const s of found)tot+=PTS[s];
+    }
+    if(!id.startsWith("mc_"))inds.push({id,name:p.name,team:p.team,pts:tot});
+  }
+  const tl=Object.entries(teams).map(([k,t])=>({k,name:t.name,pts:t.found.reduce((a,s)=>a+[...s].reduce((b,x)=>b+PTS[x],0),0)}));
+  tl.sort((a,b)=>b.pts-a.pts);inds.sort((a,b)=>b.pts-a.pts);
+  R={res,tl,inds,hits};
+}
+
+/* ---------- simpan ---------- */
+function saveState(){render();store.setState(JSON.parse(JSON.stringify(S))).catch(()=>toast("Gagal menyimpan pengaturan"))}
+function savePlayer(id,doc){P[id]=doc;render();return store.setPlayer(id,JSON.parse(JSON.stringify(doc))).catch(()=>toast("Jawaban belum terkirim. Cek koneksi internet."))}
+
+/* ---------- tampilan ---------- */
+const view=()=>location.hash==="#peserta"?"play":"dash";
+function render(){
+  compute();
+  const v=view();
+  $("dash").classList.toggle("hide",v!=="dash");$("play").classList.toggle("hide",v!=="play");
+  $("navDash").classList.toggle("on",v==="dash");$("navPlay").classList.toggle("on",v==="play");
+  $("host").classList.toggle("hide",!host);$("pinCard").classList.toggle("hide",host);
+  $("teamlist").innerHTML=R.tl.filter(t=>t.k!=="-").map(t=>`<option value="${esc(t.name)}">`).join("");
+  v==="dash"?renderDash():renderPlay();
+}
+function renderDash(){
+  const K=keyOf(),q=S.q,qk=K[q],rev=(S.rev&&S.rev[q])||[];
+  $("qtabs").innerHTML=`<span class="lbl">Soal</span>`+K.map((_,i)=>`<button data-q="${i}" class="${i===q?"on":""}" ${host?"":"disabled"} aria-label="Soal ${i+1}">${i+1}</button>`).join("");
+  $("bqn").textContent=`Soal ${q+1} dari 5`;$("bq").textContent=qk.q;
+  $("rows").innerHTML=qk.a.map(([label],i)=>{
+    const on=rev.includes(i),h=R.hits[q][i].size;
+    return `<button class="row ${on?"on":""}" data-slot="${i}" ${host?"":"disabled"}><span class="n">${i+1}</span><span class="t">${on?esc(label):""}</span>${!on&&h?`<span class="hit">${h} tim menemukan</span>`:"<span></span>"}<span class="p">${PTS[i]}</span></button>`;
+  }).join("");
+  const n=Object.values(R.res).reduce((a,r)=>a+((r[q]||[]).length),0);
+  $("bopen").textContent=S.open?"● Jawaban dibuka":"■ Jawaban ditutup";
+  $("bcount").textContent=`${n} jawaban masuk · ${Object.keys(P).filter(i=>!i.startsWith("mc_")).length} peserta`;
+  const lb=(el,list,sub)=>{const mx=Math.max(1,...list.map(x=>x.pts));
+    $(el).innerHTML=list.length?list.slice(0,8).map((x,i)=>`<div class="it ${i===0?"first":""}"><span class="rk">${i+1}</span><div><div class="nm">${esc(x.name)}${sub&&x.team?` <span class="note">· ${esc(x.team)}</span>`:""}</div><div class="bar"><i style="width:${x.pts/mx*100}%"></i></div></div><span class="sc">${x.pts}</span></div>`).join(""):`<p class="empty">Belum ada ${sub?"peserta":"tim"}. Skor muncul begitu jawaban masuk.</p>`};
+  lb("lbTeam",R.tl.filter(t=>t.k!=="-"));lb("lbInd",R.inds,true);
+  if(!host)return;
+  $("bOpen").textContent=S.open?"Tutup jawaban":"Buka jawaban";
+  $("maxAns").value=String(S.max);$("showRes").checked=!!S.show;
+  $("feedH").textContent=`Jawaban masuk · Soal ${q+1}`;
+  if($("feed").contains(document.activeElement))return;
+  const items=[];
+  for(const [id,r] of Object.entries(R.res))for(const a of r[q]||[])items.push({id,p:P[id],a});
+  items.sort((x,y)=>(y.a.at||0)-(x.a.at||0));
+  $("feed").innerHTML=items.length?items.map(({id,p,a})=>{
+    const chip=a.ovr?`<span class="chip o">Dikoreksi host</span>`:a.slot<0?`<span class="chip n">Tidak ada di papan</span>`:a.score>=.85?`<span class="chip y">Tepat · #${a.slot+1}</span>`:`<span class="chip m">Mendekati · #${a.slot+1}</span>`;
+    const val=a.ovr?String(a.slot):"auto";
+    return `<div class="fi"><div><b>${esc(a.t)}${chip}</b><small>${esc(p.name||"")} · ${esc(p.team||"")}</small></div><select data-ov="${esc(ovKey(id,q,a.i))}" aria-label="Koreksi hasil"><option value="auto" ${val==="auto"?"selected":""}>Otomatis</option><option value="-1" ${val==="-1"?"selected":""}>Salah</option>${PTS.map((pt,s)=>`<option value="${s}" ${val===String(s)?"selected":""}>#${s+1} (${pt})</option>`).join("")}</select></div>`;
+  }).join(""):`<p class="empty">Belum ada jawaban untuk soal ini.</p>`;
+}
+function renderPlay(){
+  const mine=P[me],K=keyOf(),q=S.q;
+  const joined=!!(mine&&mine.name)&&!editingName;
+  $("join").classList.toggle("hide",joined);$("game").classList.toggle("hide",!joined);
+  if(!joined)return;
+  $("whoTxt").textContent=`${mine.name} · Tim ${mine.team}`;
+  const meI=R.inds.find(x=>x.id===me),tm=R.tl.find(t=>t.k===(norm(mine.team)||"-"));
+  $("myPts").textContent=meI?meI.pts:0;$("tmPts").textContent=tm?tm.pts:0;$("tmLbl").textContent=`Poin tim ${mine.team}`;
+  $("pqn").textContent=`Soal ${q+1} dari 5`;$("pqt").textContent=K[q].q;
+  const list=(R.res[me]&&R.res[me][q])||[],left=S.max-list.length;
+  const can=S.open&&left>0;
+  $("pans").disabled=!can;$("ansBtn").disabled=!can;
+  $("ansBtn").textContent=can?`Kirim jawaban (sisa ${left})`:"Kirim jawaban";
+  const w=$("waitMsg");w.classList.toggle("hide",can);
+  w.textContent=!S.open?"Jawaban sedang ditutup host. Tunggu soal berikutnya.":"Jatah jawabanmu untuk soal ini sudah habis. Lihat papan!";
+  $("mine").innerHTML=list.map(a=>{
+    const r=!S.show?"Terkirim":a.slot<0?"Belum ada di papan":`${a.ovr||a.score>=.85?"Tepat":"Mendekati"} · +${PTS[a.slot]}`;
+    return `<div><span>${esc(a.t)}</span><em>${esc(r)}</em></div>`}).join("");
+}
+
+/* ---------- aksi host ---------- */
+$("pinF").addEventListener("submit",e=>{e.preventDefault();
+  if($("pin").value===String(CFG.PIN||"2026")){host=true;try{sessionStorage.setItem("f100host","1")}catch{};$("pin").value="";render()}else toast("PIN salah")});
+$("bLogout").onclick=()=>{host=false;try{sessionStorage.removeItem("f100host")}catch{};render()};
+document.addEventListener("click",e=>{
+  const qb=e.target.closest("[data-q]");if(qb&&host){S.q=+qb.dataset.q;saveState();return}
+  const rb=e.target.closest("[data-slot]");if(rb&&host){const s=+rb.dataset.slot,r=new Set(S.rev[S.q]||[]);r.has(s)?r.delete(s):r.add(s);S.rev={...S.rev,[S.q]:[...r]};saveState()}
+});
+$("feed").addEventListener("change",e=>{const k=e.target.dataset.ov;if(!k)return;const ov={...(S.ov||{})};if(e.target.value==="auto")delete ov[k];else ov[k]=+e.target.value;S.ov=ov;e.target.blur();saveState()});
+$("bOpen").onclick=()=>{S.open=!S.open;saveState()};
+$("bAll").onclick=()=>{S.rev={...S.rev,[S.q]:[0,1,2,3,4]};saveState()};
+$("bNone").onclick=()=>{S.rev={...S.rev,[S.q]:[]};saveState()};
+$("bNext").onclick=()=>{S.q=(S.q+1)%5;S.open=true;saveState()};
+$("bFull").onclick=()=>{try{document.documentElement.requestFullscreen().catch(()=>{})}catch{}};
+$("maxAns").onchange=e=>{S.max=+e.target.value;saveState()};
+$("showRes").onchange=e=>{S.show=e.target.checked;saveState()};
+$("mcgo").onclick=()=>{
+  const team=$("mcteam").value.trim(),t=$("mcans").value.trim();
+  if(!team||!t){toast("Isi nama tim dan jawaban");return}
+  const id="mc_"+(norm(team).replace(/ /g,"-")||"tim");
+  const d=JSON.parse(JSON.stringify(P[id]||{name:"MC",team,ans:{}}));
+  d.ans[S.q]=[...(d.ans[S.q]||[]),{t,at:Date.now()}];
+  savePlayer(id,d);$("mcans").value="";
+  const m=match(t,keyOf()[S.q]);toast(m.slot<0?"Tidak ada di papan":`Cocok dengan jawaban #${m.slot+1} (${PTS[m.slot]} poin)`);
+};
+$("keyEd").addEventListener("toggle",e=>{if(!e.target.open)return;
+  $("keyBox").innerHTML=keyOf().map((k,i)=>`<div class="field"><label for="kq${i}">Soal ${i+1}</label><input type="text" id="kq${i}" value="${esc(k.q)}"><textarea id="ka${i}" aria-label="Jawaban soal ${i+1}">${esc(k.a.map(([l,w])=>l+" | "+w).join("\n"))}</textarea></div>`).join("")});
+$("keySave").onclick=()=>{
+  const nk=[0,1,2,3,4].map(i=>{const lines=$("ka"+i).value.split("\n").map(s=>s.trim()).filter(Boolean).slice(0,5);while(lines.length<5)lines.push("-");return{q:$("kq"+i).value.trim(),a:lines.map(l=>{const [a,...b]=l.split("|");return[a.trim(),b.join("|").trim()]})}});
+  S.key=nk;saveState();toast("Kunci jawaban disimpan");
+};
+$("keyDef").onclick=()=>{S.key=null;saveState();$("keyEd").open=false;toast("Kunci bawaan dipakai lagi")};
+$("bReset").onclick=()=>{P={};S={...JSON.parse(JSON.stringify(DEFS)),key:S.key};saveState();store.delAll();document.querySelectorAll("details").forEach(d=>d.open=false);toast("Permainan direset")};
+
+/* ---------- aksi peserta ---------- */
+try{$("pname").value=localStorage.getItem("f100name")||"";$("pteam").value=localStorage.getItem("f100team")||""}catch{}
+$("joinF").addEventListener("submit",e=>{e.preventDefault();
+  const name=$("pname").value.trim(),team=$("pteam").value.trim();if(!name||!team)return;
+  try{localStorage.setItem("f100name",name);localStorage.setItem("f100team",team)}catch{}
+  const d=JSON.parse(JSON.stringify(P[me]||{ans:{}}));d.name=name;d.team=team;editingName=false;savePlayer(me,d);
+});
+$("chg").onclick=()=>{const d=P[me];$("pname").value=d.name;$("pteam").value=d.team;editingName=true;render()};
+$("ansF").addEventListener("submit",e=>{e.preventDefault();
+  const t=$("pans").value.trim(),d=JSON.parse(JSON.stringify(P[me]||{ans:{}}));if(!t||!S.open)return;
+  const list=d.ans[S.q]||[];if(list.length>=S.max)return;
+  if(list.some(a=>norm(a.t)===norm(t))){toast("Jawaban itu sudah kamu kirim");return}
+  d.ans[S.q]=[...list,{t,at:Date.now()}];$("pans").value="";
+  savePlayer(me,d);
+  if(S.show){const m=match(t,keyOf()[S.q]);toast(m.slot<0?"Belum ada di papan, coba lagi!":`Mantap! +${PTS[m.slot]} poin`)}else toast("Jawaban terkirim");
+});
+addEventListener("hashchange",render);
+
+/* ---------- link & QR peserta ---------- */
+const plink=location.href.split("#")[0]+"#peserta";
+$("plink").textContent=plink;$("plink").href=plink;
+try{new QRCode($("qr"),{text:plink,width:240,height:240,colorDark:"#00529C",colorLight:"#ffffff"})}catch{}
+
+/* ---------- mulai ---------- */
+render();
+store.onState(v=>{S=fixState(v);render()});
+store.onPlayers(v=>{const np={};for(const [k,p] of Object.entries(v||{}))np[k]=fixPlayer(p);P=np;render()});
+}
+</script>
+</body>
+</html>
